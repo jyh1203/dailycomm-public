@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-11-29T22:35:44.623Z",
+    "generatedAt": "2026-11-29T23:35:35.076Z",
     "stats": {
       "totalRaw": 0,
       "totalDeduped": 0,
@@ -94,18 +94,18 @@
         ]
       },
       "sourceDomainUnknownCount": 0,
-      "droppedLowRelevanceCount": 388,
+      "droppedLowRelevanceCount": 380,
       "droppedNoIdCount": 0,
       "noUsableCandidatePages": 340,
-      "droppedMediaMismatchCount": 541,
-      "droppedKeywordRuleCount": 28,
-      "droppedPeriodCount": 264,
+      "droppedMediaMismatchCount": 498,
+      "droppedKeywordRuleCount": 27,
+      "droppedPeriodCount": 255,
       "droppedBlockedTextCount": 0,
       "englishOnlyDropped": 0,
       "dropReasonCount": {
-        "media_not_whitelisted": 541,
-        "outside_period_d": 264,
-        "keyword_title_required_miss": 28
+        "media_not_whitelisted": 498,
+        "outside_period_d": 255,
+        "keyword_title_required_miss": 27
       }
     }
   },
